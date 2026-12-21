@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import './createPost.css'
+import './CreatePost.css'
 import axios from 'axios'
 
 const CreatePost = ({ onPostCreated }) => {
