@@ -1,0 +1,31 @@
+.post-filters {
+    display: flex;
+    gap: 8px;
+    padding: 12px 10px;
+    overflow-x: auto;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+
+.post-filters::-webkit-scrollbar {
+    display: none; 
+}
+
+.post-filters button {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background-color: white;
+    font-size: 13px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.post-filters button.active {
+    background-color: #1877f2;
+    color: white;
+    border-color: #1877f2;
+}

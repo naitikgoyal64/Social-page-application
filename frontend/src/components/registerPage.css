@@ -1,0 +1,87 @@
+.register-details {
+    width: 350px;
+    margin: 80px auto;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.register-details h3 {
+    text-align: center;
+    font-size: 25px;
+    color: #222;
+    margin: 0 0 10px;
+}
+
+.register-details input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.register-details input:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.12);
+}
+
+.Registerbtn {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6c63ff;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.Registerbtn:hover {
+    background-color: #554bdc;
+    transform: translateY(-2px);
+}
+
+.register-details h4,h5 {
+    text-align: center;
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+.register-details h4 a:hover,
+.register-details h5 a:hover {
+    color: #2459ae;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.password-field {
+    position: relative;
+    width: 100%;
+}
+
+.password-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 40px;
+}
+
+.password-field span {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 16px;
+}

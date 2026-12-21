@@ -1,0 +1,60 @@
+
+.like-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f5f5;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.like-page-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.like-page-header button {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.like-page-header h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.like-user-list {
+    margin-top: 15px;
+}
+
+.like-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.like-user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ded8f5;
+    color: #715ebd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.like-user p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+}

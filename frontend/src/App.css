@@ -1,0 +1,8 @@
+.app {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding-top: 55px;
+    box-sizing: border-box;
+}
